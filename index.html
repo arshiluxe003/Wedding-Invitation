@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aarav & Meera | Wedding Invitation</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#090909;color:#f8f0df;font-family:Poppins,sans-serif}
+:root{--gold:#d8b56a;--light:#f5e3b6}
+.hero{
+min-height:100vh;display:flex;align-items:center;justify-content:center;
+text-align:center;padding:30px 18px;position:relative;
+background:radial-gradient(ellipse at center,#30200e 0%,#100d09 48%,#050505 100%);
+}
+.hero:before{content:"";position:absolute;inset:16px;border:1px solid #b9934c;pointer-events:none}
+.hero:after{content:"✦";position:absolute;top:35px;color:var(--gold);font-size:28px}
+.content{max-width:750px;position:relative;z-index:1}
+.small{font-family:Cinzel,serif;color:var(--gold);letter-spacing:5px;font-size:12px}
+h1{font-family:'Great Vibes',cursive;font-size:clamp(65px,12vw,115px);font-weight:400;color:var(--light);margin:28px 0}
+.amp{color:var(--gold)}
+.date{font-family:Cinzel,serif;letter-spacing:3px;color:var(--gold);margin:22px 0}
+button,.btn{border:1px solid var(--gold);background:transparent;color:var(--light);padding:13px 27px;letter-spacing:2px;font-family:Cinzel,serif;cursor:pointer;text-decoration:none;display:inline-block;margin-top:22px;transition:.3s}
+button:hover,.btn:hover{background:var(--gold);color:#090909}
+section{padding:85px 20px;text-align:center}
+.heading{font-family:Cinzel,serif;color:var(--gold);font-size:clamp(22px,5vw,34px);margin-bottom:18px}
+.script{font-family:'Great Vibes',cursive;font-size:43px;color:var(--light);margin:15px}
+.line{width:75px;height:1px;background:var(--gold);margin:22px auto}
+.story{max-width:650px;margin:auto;line-height:2;color:#d3c8b4;font-weight:300}
+.names{font-family:'Great Vibes',cursive;font-size:clamp(45px,9vw,72px);color:var(--light);margin:20px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;max-width:850px;margin:35px auto}
+.card{border:1px solid #72572e;padding:30px 15px;background:linear-gradient(145deg,#17120c,#090909)}
+.card h3{font-family:Cinzel,serif;color:var(--gold);margin-bottom:15px}
+.card p{color:#d5c8b3;line-height:2;font-size:14px}
+.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:30px auto}
+.time{border:1px solid #92703b;padding:15px;min-width:75px}
+.time strong{display:block;color:var(--gold);font-family:Cinzel,serif;font-size:25px}
+.time span{font-size:10px;letter-spacing:2px}
+form{max-width:420px;margin:25px auto;display:grid;gap:14px}
+input,select{background:#17130e;border:1px solid #72572e;color:white;padding:14px;font:inherit;width:100%}
+footer{padding:35px 15px;text-align:center;border-top:1px solid #574321;color:#bca77f;font-size:12px;letter-spacing:2px}
+#message{color:var(--gold);margin-top:15px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+<div class="content">
+<p class="small">TOGETHER WITH THEIR FAMILIES</p>
+<h1>Aarav <span class="amp">&</span> Meera</h1>
+<div class="line"></div>
+<p class="small">REQUEST THE HONOUR OF YOUR PRESENCE</p>
+<p class="date">20 • FEBRUARY • 2027</p>
+<p style="color:#d5c8b3">As two hearts begin a beautiful journey together...</p>
+<button onclick="document.getElementById('welcome').scrollIntoView()">EXPLORE INVITATION ↓</button>
+</div>
+</header>
+
+<section id="welcome">
+<p class="small">A NEW CHAPTER BEGINS</p>
+<h2 class="heading">A Celebration of Love</h2>
+<div class="line"></div>
+<p class="story">With the blessings of our families, we invite you to join us as we celebrate the beginning of our forever. Your presence will make our special day even more memorable.</p>
+<div class="names">Aarav & Meera</div>
+<p class="small">FOREVER • STARTS • HERE</p>
+</section>
+
+<section style="background:#100d09">
+<h2 class="heading">The Wedding Countdown</h2>
+<p class="story">The big day is getting closer!</p>
+<div class="countdown">
+<div class="time"><strong id="days">00</strong><span>DAYS</span></div>
+<div class="time"><strong id="hours">00</strong><span>HOURS</span></div>
+<div class="time"><strong id="minutes">00</strong><span>MINUTES</span></div>
+<div class="time"><strong id="seconds">00</strong><span>SECONDS</span></div>
+</div>
+</section>
+
+<section>
+<p class="small">SAVE THE DATE</p>
+<h2 class="heading">Wedding Celebrations</h2>
+<div class="cards">
+<div class="card">
+<h3>Haldi Ceremony</h3>
+<p>19 February 2027</p>
+<p>11:00 AM onwards</p>
+<p>Family Courtyard</p>
+</div>
+<div class="card">
+<h3>Wedding Ceremony</h3>
+<p>20 February 2027</p>
+<p>7:00 PM onwards</p>
+<p>Royal Celebration Hall</p>
+</div>
+<div class="card">
+<h3>Reception</h3>
+<p>21 February 2027</p>
+<p>7:30 PM onwards</p>
+<p>Grand Banquet Hall</p>
+</div>
+</div>
+</section>
+
+<section style="background:#100d09">
+<h2 class="heading">The Venue</h2>
+<p class="script">A beautiful place for a beautiful beginning</p>
+<div class="line"></div>
+<p class="story">Royal Celebration Hall<br>New Delhi, India</p>
+</section>
+
+<section>
+<h2 class="heading">Be Our Guest</h2>
+<p class="story">We would be delighted to celebrate this special occasion with you.</p>
+<form id="rsvp">
+<input type="text" placeholder="Your Name" required>
+<select required>
+<option value="">Will you attend?</option>
+<option>Joyfully Accept</option>
+<option>Regretfully Decline</option>
+</select>
+<input type="number" placeholder="Number of Guests" min="1" max="20" required>
+<button type="submit">SEND RSVP</button>
+</form>
+<p id="message"></p>
+</section>
+
+<footer>
+<p>WITH LOVE & BLESSINGS</p>
+<p style="margin-top:12px">AARAV & MEERA • 2027</p>
+<p style="margin-top:22px">Made with 💛 by DreamWeb Designs</p>
+</footer>
+
+<script>
+const weddingDate = new Date("February 20, 2027 19:00:00").getTime();
+
+function updateCountdown(){
+ const now=Date.now();
+ const distance=weddingDate-now;
+ if(distance<=0){
+  ["days","hours","minutes","seconds"].forEach(id=>document.getElementById(id).textContent="00");
+  return;
+ }
+ document.getElementById("days").textContent=Math.floor(distance/86400000);
+ document.getElementById("hours").textContent=Math.floor((distance%86400000)/3600000);
+ document.getElementById("minutes").textContent=Math.floor((distance%3600000)/60000);
+ document.getElementById("seconds").textContent=Math.floor((distance%60000)/1000);
+}
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+document.getElementById("rsvp").addEventListener("submit",function(e){
+ e.preventDefault();
+ document.getElementById("message").textContent="Thank you! Your RSVP demo has been submitted on this page. 💛";
+ this.reset();
+});
+</script>
+</body>
+</html>
